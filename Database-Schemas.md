@@ -1,0 +1,1 @@
+![schemas](/images/slice-of-home.png)
