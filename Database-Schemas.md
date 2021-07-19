@@ -1,1 +1,1 @@
-![schemas](/images/slice-of-home.png)
+![schemas][[images/slice-of-home.png]]
