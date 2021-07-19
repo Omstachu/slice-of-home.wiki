@@ -7,15 +7,27 @@
 
 
 ## Trips
-* Logged in Users should be able to see a list of all the Spots in their Trips itinerary in order
-* Logged in Users should be able to add Spots to their Trips itinerary
-* Logged in Users should be able to delete Spots from their Trips itinerary
-* Logged in Users should be able to edit the dates of Trips in their Trips itinerary
+> Logged in Users should be able to 
+* See a list of all the Spots in their Trips itinerary in order
+* Add Spots to their Trips itinerary
+* Delete Spots from their Trips itinerary
+* Edit the dates of Trips in their Trips itinerary
 
 ## Spots
+> All Users should be able to
+* See a page with images and descriptions of a travel destination(Spot)
 
+> Logged in Users should be able to 
+* Create a new Spot upon clicking and "Add new Spot" button that should be present on the Navbar and Home page
+* Delete a Spot if and only if it belongs to the user
+* Edit the description and images of a Spot that belongs to them
 
+## Reviews (Bonus Feature)
+> All Users should be able to
+* View a list of reviews on any given Spot page
 
-## Reviews
-
+> Logged in Users should be able to
+* Create a new review on any given Spot page
+* Delete a review if it belongs to the User
+* Edit a review if it belongs to the User 
 
