@@ -31,3 +31,5 @@
 * Delete a review if it belongs to the User
 * Edit a review if it belongs to the User 
 
+## Google API Integration (Bonus Feature)
+* Google Maps should be embedded onto every Spot page showing the general location/radius of the spot
