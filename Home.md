@@ -5,7 +5,6 @@
 * Existing Users should have the ability to login to their account
 * Logged in Users should have the ability to log out of their account
 
-
 ## Trips
 > Logged in Users should be able to 
 * See a list of all the Spots in their Trips itinerary in order
