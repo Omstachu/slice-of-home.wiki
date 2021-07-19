@@ -2,6 +2,7 @@
 
 ## Authentication
 * New Users should have the ability to register a new account
+* New Users should be able to use a Demo account to test the features of the website
 * Existing Users should have the ability to login to their account
 * Logged in Users should have the ability to log out of their account
 
