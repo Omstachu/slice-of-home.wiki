@@ -1,1 +1,1 @@
-[[images/slice-of-home-2.png]]
+[[images/slice-of-home-4.png]]
